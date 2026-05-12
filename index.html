@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Meal Order System</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<h1>Choose Your Meal</h1>
+
+<form id="orderForm" action="https://formspree.io/f/myznevdv" method="POST">
+
+<!-- ===================== 1 CHICKEN & RICE ===================== -->
+<div class="meal">
+
+<h2>1. Chicken & Rice</h2>
+
+<img class="meal-image" src="https://messages-prod.27c852f3500f38c1e7786e2c9ff9e48f.r2.cloudflarestorage.com/019e1744-4192-7fac-a87c-cb8d9a6a659b/1778597843266-019e1cb0-d3f6-7f50-8005-4702de54df92.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=b33de61d4f22a31b59b25364ab5037c5%2F20260512%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20260512T145723Z&X-Amz-Expires=3600&X-Amz-Signature=31c5a88d798d51987e4003c4429fb4c6857b86a894c041a55e8d3cfc5a510570&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject" alt="Chicken & Rice">
+
+<strong>Chicken</strong>
+
+<div class="option">
+<input type="checkbox" data-price="11" data-calories="248" data-protein="46" data-carbs="0" data-fat="5">
+<label>150g Chicken - 11 DH</label>
+<input type="number" class="quantity" value="1" min="1" disabled>
+</div>
+
+<div class="option">
+<input type="checkbox" data-price="15" data-calories="330" data-protein="62" data-carbs="0" data-fat="7">
+<label>200g Chicken - 15 DH</label>
+<input type="number" class="quantity" value="1" min="1" disabled>
+</div>
+
+<div class="option">
+<input type="checkbox" data-price="18" data-calories="413" data-protein="80" data-carbs="0" data-fat="9">
+<label>250g Chicken - 18 DH</label>
+<input type="number" class="quantity" value="1" min="1" disabled>
+</div>
+
+<strong>Rice</strong>
+
+<div class="option">
+<input type="checkbox" data-price="5" data-calories="195" data-protein="4" data-carbs="42" data-fat="0">
+<label>150g Rice - 5 DH</label>
+<input type="number" class="quantity" value="1" min="1" disabled>
+</div>
+
+<div class="option">
+<input type="checkbox" data-price="6" data-calories="260" data-protein="5" data-carbs="55" data-fat="0">
+<label>200g Rice - 6 DH</label>
+<input type="number" class="quantity" value="1" min="1" disabled>
+</div>
+
+<div class="option">
+<input type="checkbox" data-price="7" data-calories="325" data-protein="6" data-carbs="70" data-fat="0">
+<label>250g Rice - 7 DH</label>
+<input type="number" class="quantity" value="1" min="1" disabled>
+</div>
+
+<div class="summary">
+<p class="price-display">Price: 0</p>
+<p class="calories-display">Calories: 0</p>
+<p class="protein-display">P: 0</p>
+<p class="carbs-display">C: 0</p>
+<p class="fat-display">F: 0</p>
+</div>
+
+</div>
+
+<!-- ===================== 2 PIZZA ===================== -->
+<div class="meal">
+
+<h2>2. Pizza</h2>
+
+<img class="meal-image" src="https://cdn.stocksnap.io/img-thumbs/960w/pizza-food_R926LU1YEA.jpg" alt="Pizza">
+
+<div class="option">
+<input type="checkbox" data-price="20" data-calories="700" data-protein="28" data-carbs="85" data-fat="30">
+<label>Small Pizza - 20 DH</label>
+<input type="number" class="quantity" value="1" min="1" disabled>
+</div>
+
+<div class="option">
+<input type="checkbox" data-price="30" data-calories="1000" data-protein="40" data-carbs="110" data-fat="40">
+<label>Medium Pizza - 30 DH</label>
+<input type="number" class="quantity" value="1" min="1" disabled>
+</div>
+
+<div class="option">
+<input type="checkbox" data-price="40" data-calories="1300" data-protein="55" data-carbs="150" data-fat="55">
+<label>Large Pizza - 40 DH</label>
+<input type="number" class="quantity" value="1" min="1" disabled>
+</div>
+
+<div class="summary">
+<p class="price-display">Price: 0</p>
+<p class="calories-display">Calories: 0</p>
+<p class="protein-display">P: 0</p>
+<p class="carbs-display">C: 0</p>
+<p class="fat-display">F: 0</p>
+</div>
+
+</div>
+
+<!-- ===================== 3 TACOS ===================== -->
+<div class="meal">
+
+<h2>3. Tacos</h2>
+
+<img class="meal-image" src="data:image/jpeg;base64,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" alt="Tacos">
+
+<div class="option">
+<input type="checkbox" data-price="25" data-calories="478" data-protein="25" data-carbs="40" data-fat="20">
+<label>Normal Tacos - 25 DH</label>
+<input type="number" class="quantity" value="1" min="1" disabled>
+</div>
+
+<div class="option">
+<input type="checkbox" data-price="35" data-calories="560" data-protein="35" data-carbs="55" data-fat="25">
+<label>Large Tacos - 35 DH</label>
+<input type="number" class="quantity" value="1" min="1" disabled>
+</div>
+
+<div class="summary">
+<p class="price-display">Price: 0</p>
+<p class="calories-display">Calories: 0</p>
+<p class="protein-display">P: 0</p>
+<p class="carbs-display">C: 0</p>
+<p class="fat-display">F: 0</p>
+</div>
+
+</div>
+
+<!-- ===================== 4 PANINI (NEW ADDED SECTION) ===================== -->
+<div class="meal">
+
+<h2>4. Panini</h2>
+
+<img class="meal-image" src="https://cdn.stocksnap.io/img-thumbs/960w/sandwich-plate_M9SLUDGRNT.jpg" alt="Panini">
+
+<div class="option">
+<input type="checkbox" data-price="10" data-calories="450" data-protein="20" data-carbs="40" data-fat="18">
+<label>Cheese Panini - 10 DH</label>
+<input type="number" class="quantity" value="1" min="1" disabled>
+</div>
+
+<div class="option">
+<input type="checkbox" data-price="12" data-calories="480" data-protein="22" data-carbs="42" data-fat="20">
+<label>Tuna Panini - 12 DH</label>
+<input type="number" class="quantity" value="1" min="1" disabled>
+</div>
+
+<div class="option">
+<input type="checkbox" data-price="15" data-calories="520" data-protein="28" data-carbs="45" data-fat="22">
+<label>Mixed Panini - 15 DH</label>
+<input type="number" class="quantity" value="1" min="1" disabled>
+</div>
+
+<div class="summary">
+<p class="price-display">Price: 0</p>
+<p class="calories-display">Calories: 0</p>
+<p class="protein-display">P: 0</p>
+<p class="carbs-display">C: 0</p>
+<p class="fat-display">F: 0</p>
+</div>
+
+</div>
+
+<!-- ===================== 5 DRINKS + JUICE ===================== -->
+<div class="meal">
+
+<h2>5. Drinks & Juice</h2>
+
+<img class="meal-image" src="https://messages-prod.27c852f3500f38c1e7786e2c9ff9e48f.r2.cloudflarestorage.com/019e1744-4192-7fac-a87c-cb8d9a6a659b/1778598009854-019e1cb3-9d79-705b-8881-c349dda2bc63.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=b33de61d4f22a31b59b25364ab5037c5%2F20260512%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20260512T150010Z&X-Amz-Expires=3600&X-Amz-Signature=f4b4ad2a9f0d9ca450d9745d9c7ab9c0ba73938ff285f6d3522ae056bfd8ea30&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject" alt="Drinks">
+
+<strong>Soft Drinks</strong>
+
+<div class="option">
+<input type="checkbox" data-price="6" data-calories="140" data-protein="0" data-carbs="35" data-fat="0">
+<label>Coca-Cola</label>
+<input type="number" class="quantity" value="1" min="1" disabled>
+</div>
+
+<div class="option">
+<input type="checkbox" data-price="6" data-calories="0" data-protein="0" data-carbs="0" data-fat="0">
+<label>Coca-Cola Zero</label>
+<input type="number" class="quantity" value="1" min="1" disabled>
+</div>
+
+<div class="option">
+<input type="checkbox" data-price="6" data-calories="145" data-protein="0" data-carbs="36" data-fat="0">
+<label>Sprite</label>
+<input type="number" class="quantity" value="1" min="1" disabled>
+</div>
+
+<div class="option">
+<input type="checkbox" data-price="6" data-calories="160" data-protein="0" data-carbs="39" data-fat="0">
+<label>Fanta</label>
+<input type="number" class="quantity" value="1" min="1" disabled>
+</div>
+
+<div class="option">
+<input type="checkbox" data-price="6" data-calories="150" data-protein="0" data-carbs="37" data-fat="0">
+<label>Hawai</label>
+<input type="number" class="quantity" value="1" min="1" disabled>
+</div>
+
+<strong>Juice</strong>
+
+<div class="option">
+<input type="checkbox" data-price="7" data-calories="235" data-protein="2" data-carbs="55" data-fat="1">
+<label>Banana Juice</label>
+<input type="number" class="quantity" value="1" min="1" disabled>
+</div>
+
+<div class="option">
+<input type="checkbox" data-price="12" data-calories="360" data-protein="3" data-carbs="60" data-fat="10">
+<label>Avocado Small</label>
+<input type="number" class="quantity" value="1" min="1" disabled>
+</div>
+
+<div class="option">
+<input type="checkbox" data-price="16" data-calories="530" data-protein="4" data-carbs="80" data-fat="18">
+<label>Avocado Large</label>
+<input type="number" class="quantity" value="1" min="1" disabled>
+</div>
+
+<div class="summary">
+<p class="price-display">Price: 0</p>
+<p class="calories-display">Calories: 0</p>
+<p class="protein-display">P: 0</p>
+<p class="carbs-display">C: 0</p>
+<p class="fat-display">F: 0</p>
+</div>
+
+</div>
+
+<!-- ===================== CUSTOMER INFO ===================== -->
+<div class="customer-info">
+
+<h2>Customer Information</h2>
+
+<input type="text" name="name" placeholder="Full Name" required>
+<input type="tel" name="phone" placeholder="Phone Number" required
+maxlength="10"
+minlength="14"
+pattern="^[0-10]{14}$"
+title="Phone number must be exactly 14 digits"
+inputmode="numeric">
+<textarea name="address" placeholder="Address" required></textarea>
+
+</div>
+
+<!-- ===================== FORMSPREE TOTALS ===================== -->
+<input type="hidden" name="totalPrice" id="totalPriceInput">
+<input type="hidden" name="totalCalories" id="totalCaloriesInput">
+<input type="hidden" name="totalProtein" id="totalProteinInput">
+<input type="hidden" name="totalCarbs" id="totalCarbsInput">
+<input type="hidden" name="totalFat" id="totalFatInput">
+
+<!-- ===================== TOTAL ===================== -->
+<div class="summary">
+
+<h2>Total</h2>
+
+<p id="totalPrice">Price: 0</p>
+<p id="totalCalories">Calories: 0</p>
+<p id="totalProtein">P: 0</p>
+<p id="totalCarbs">C: 0</p>
+<p id="totalFat">F: 0</p>
+
+</div>
+
+<button type="submit">Submit Order</button>
+
+</form>
+
+<script src="script.js"></script>
+
+</body>
+</html>
